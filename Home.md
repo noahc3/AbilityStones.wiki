@@ -4,14 +4,6 @@ Ability Stones is a mod that adds magical stones to Minecraft. These stones can 
 
 This wiki applies to Ability Stones 2.x.x (x.2.x.x), for Minecraft versions 1.10, 1.11 and 1.12.
 
-<img src="https://puu.sh/xlPOW/7572e3c1a3.png">
-
-<img src="https://puu.sh/xlQ0J/c7bd8e6bd3.png">
-
-<img src="https://puu.sh/xlPYa/36b41f2498.png">
-
-<img src="https://puu.sh/xlPYt/e2d5bf52da.png">
-
 ## Contents
 
 * Getting Started
@@ -20,6 +12,14 @@ This wiki applies to Ability Stones 2.x.x (x.2.x.x), for Minecraft versions 1.10
 * Basic Ability Stones
 * Advanced Infuser
 * Adept Ability Stones
+
+<img src="https://puu.sh/xlPOW/7572e3c1a3.png">
+
+<img src="https://puu.sh/xlQ0J/c7bd8e6bd3.png">
+
+<img src="https://puu.sh/xlPYa/36b41f2498.png">
+
+<img src="https://puu.sh/xlPYt/e2d5bf52da.png">
 
 ## Links
 
