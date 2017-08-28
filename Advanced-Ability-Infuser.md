@@ -39,6 +39,10 @@ If you still don't understand, just try it out. The Advanced Ability Infuser rep
 
 <img src="https://puu.sh/xlUqF/a28b11f7db.png" width="300">
 
+## Crafting Recipe
+
+<img src="https://puu.sh/xlR5N/e47fd83517.png" width="300">
+
 ## Available Abilities & Upgrades
 
 For more information on how each ability works, see Adept Ability Stone.
@@ -66,7 +70,3 @@ For more information on how each ability works, see Adept Ability Stone.
 |     **Upgrade**    | **Dust Cost** | **Ingredients** |
 |:------------------:|:-------------:|:---------------:|
 | Time Amplification |       2       |   • 1 x Clock   |
-
-## Crafting Recipe
-
-<img src="https://puu.sh/xlR5N/e47fd83517.png" width="300">
