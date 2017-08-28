@@ -39,11 +39,13 @@ If you still don't understand, just try it out. The Advanced Ability Infuser rep
 
 <img src="https://puu.sh/xlUqF/a28b11f7db.png" width="300">
 
-## Available Abilities
+## Available Abilities & Upgrades
 
 For more information on how each ability works, see Adept Ability Stone.
 
-|        **Ability**        | Dust Cost |                          **Ingredients**                         |
+### Abilities
+
+|        **Ability**        | **Dust Cost** |                          **Ingredients**                         |
 |:-------------------------:|:---------:|:----------------------------------------------------------------:|
 |      Fire Resistance      |     7     |                • Potion of Fire Resistance (8:00)                |
 |        Invisibility       |     7     |                  • Potion of Invisibility (8:00)                 |
@@ -58,6 +60,12 @@ For more information on how each ability works, see Adept Ability Stone.
 |           Flight          |     20    |         • 8 x Feather<br>• 1 x Diamond Block<br>• 2 x Gold Block         |
 |        Item Repair        |     20    |             • 1 x Diamond<br>• 1 x Gold Ingot<br>• 1 x Anvil             |
 | Weapon Cooldown Reduction |     20    | • 1 x Potion of Swiftness (3:00)<br>• 1 x Armor Stand<br>• 3 x Gunpowder |
+
+### Upgrades
+
+|     **Upgrade**    | **Dust Cost** | **Ingredients** |
+|:------------------:|:-------------:|:---------------:|
+| Time Amplification |       2       |   • 1 x Clock   |
 
 ## Crafting Recipe
 
