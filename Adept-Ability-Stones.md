@@ -2,9 +2,15 @@ Adept Ability Stones are a more capable version of their simpler counterpart.
 
 ## Mechanics
 
-Adept Ability Stones are capable of storing and using up to four abilities at once, and can be infused with other more advanced abilities that Basic Ability Stones cannot be. For more information on infusing multiple abilities, see Advanced Ability Infuser.
+Adept Ability Stones are capable of storing and using up to four abilities at once, and can be infused with other more advanced abilities that Basic Ability Stones cannot be.
+
+All Adept Ability Stones are infused with an Advanced Ability Infuser.
 
 ## Ability Effects
+
+For more informtion on infusing Adept Ability Stones and ingredients, see Advanced Ability Infuser.
+
+### Abilities
 
 |        **Ability**        | **Effect Details**                                                                                                                                                 |
 |:-------------------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -21,3 +27,9 @@ Adept Ability Stones are capable of storing and using up to four abilities at on
 |           Flight          | Enables creative-mode flight on the player while the stone is active.                                                                                              |
 |        Item Repair        | Every tick, a repairable item (ie. has a durability bar and is not at full durability) is chosen at random from the player's inventory and is repaired by 1 point. |
 | Weapon Cooldown Reduction | Adds four to the player's default item swing recharge speed, effectively doubling the player's weapon swing recharge speed.                                        |
+
+### Upgrades
+
+|     **Upgrade**    | **Upgrade Details**                                                  |
+|:------------------:|----------------------------------------------------------------------|
+| Time Amplification | Increases the stones active use time by 1 minute per applied upgrade |
