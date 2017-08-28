@@ -21,3 +21,13 @@ For more information on what each ability does, see Basic Ability Stones.
 |    Swiftness Stone    |     Potion of Swiftness (II)     |
 | Water Breathing Stone | Potion of Water Breathing (8:00) |
 |    Saturation Stone   |       Regular Golden Apple       |
+
+## Crafting Recipe
+
+<img src="https://puu.sh/xlQsc/8e396e2cf4.png" width="300">
+
+## Usage
+
+Advanced Ability Infuser
+
+<img src="https://puu.sh/xlR5N/e47fd83517.png" width="300">
