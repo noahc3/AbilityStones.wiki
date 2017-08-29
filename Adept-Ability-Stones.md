@@ -2,13 +2,13 @@ Adept Ability Stones are a more capable version of their simpler counterpart.
 
 ## Mechanics
 
-Adept Ability Stones are capable of storing and using up to four abilities at once, and can be infused with other more advanced abilities that Basic Ability Stones cannot be.
+Adept Ability Stones are capable of storing and using up to four abilities at once, and can be infused with other more advanced abilities that [Basic Ability Stones](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Stones) cannot be.
 
-All Adept Ability Stones are infused with an Advanced Ability Infuser.
+All [Adept Ability Stones](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser) are infused with an Advanced Ability Infuser.
 
 ## Ability Effects
 
-For more informtion on infusing Adept Ability Stones and ingredients, see Advanced Ability Infuser.
+For more informtion on infusing Adept Ability Stones and ingredients, see [Advanced Ability Infuser](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser).
 
 ### Abilities
 
