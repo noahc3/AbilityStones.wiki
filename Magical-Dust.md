@@ -14,11 +14,11 @@ Mundane Stone
 
 <img src="https://puu.sh/xlQvZ/05edcc04ff.png" width="300">
 
-Ability Infuser
+[Ability Infuser](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Infuser)
 
 <img src="https://puu.sh/xlQsc/8e396e2cf4.png" width="300">
 
-Advanced Ability Infuser
+[Advanced Ability Infuser](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser)
 
 <img src="https://puu.sh/xlR5N/e47fd83517.png" width="300">
 
