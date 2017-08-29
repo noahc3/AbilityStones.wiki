@@ -33,4 +33,4 @@ Source Code: [GitHub](https://github.com/noahc3/AbilityStones)
 
 ## Other
 
-* Differences between the 1.10-1.12 version and the original 1.8.9 version of Ability Stones
+Please note that the original x.1.x.x (MC 1.8.9) version of the mod is no longer being updated and is not supported. It is missing most of the features and changes available in version x.2.x.x (MC 1.10-1.12).
