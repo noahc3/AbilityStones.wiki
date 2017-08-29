@@ -13,6 +13,8 @@ This wiki applies to Ability Stones 2.x.x (x.2.x.x), for Minecraft versions 1.10
 * [Advanced Ability Infuser](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser)
 * [Adept Ability Stones](https://github.com/noahc3/AbilityStones/wiki/Adept-Ability-Stones)
 
+## Screenshots
+
 <img src="https://puu.sh/xlPOW/7572e3c1a3.png">
 
 <img src="https://puu.sh/xlQ0J/c7bd8e6bd3.png">
