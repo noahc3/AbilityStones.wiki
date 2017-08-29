@@ -1,9 +1,9 @@
-### Overview
-* Home
-* Contents
-* Screenshots
-* Links
-* Other
+### [Overview](https://github.com/noahc3/AbilityStones/wiki)
+* [Home](https://github.com/noahc3/AbilityStones/wiki)
+* [Contents](https://github.com/noahc3/AbilityStones/wiki#contents)
+* [Screenshots](https://github.com/noahc3/AbilityStones/wiki#screenshots)
+* [Links](https://github.com/noahc3/AbilityStones/wiki#links)
+* [Other](https://github.com/noahc3/AbilityStones/wiki#other)
 
 ### [Getting Started](https://github.com/noahc3/AbilityStones/wiki/Getting-Started)
 
