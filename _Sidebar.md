@@ -15,4 +15,17 @@
 ### [Basic Ability Infuser](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Infuser)
 * [Overview](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Infuser)
 * [Mechanics](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Infuser)
-* [Infusions](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Infuser)
+* [Available Infusions](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Infuser)
+* [Crafting Recipe](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Infuser#crafting-recipe)
+* [Usage](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Infuser#usage)
+
+### [Basic Ability Stones](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Stones)
+* [Overview](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Stones)
+* [Mechanics](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Stones#mechanics)
+* [Variants](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Stones#basic-ability-stone-variants)
+
+### [Advanced Ability Infuser](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser)
+* [Overview](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser)
+* [Mechanics](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#mechanics)
+    * [Overview]((https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#mechanics))
+    * [Dust Consumption Curve](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#dust-cosumption-curve)
