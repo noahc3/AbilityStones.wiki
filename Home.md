@@ -6,12 +6,12 @@ This wiki applies to Ability Stones 2.x.x (x.2.x.x), for Minecraft versions 1.10
 
 ## Contents
 
-* Getting Started
-* Magical Dust
-* Basic Infuser
-* Basic Ability Stones
-* Advanced Infuser
-* Adept Ability Stones
+* [Getting Started](https://github.com/noahc3/AbilityStones/wiki/Getting-Started)
+* [Magical Dust](https://github.com/noahc3/AbilityStones/wiki/Magical-Dust)
+* [Basic Ability Infuser](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Infuser)
+* [Basic Ability Stones](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Stones)
+* [Advanced Ability Infuser](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser)
+* [Adept Ability Stones](https://github.com/noahc3/AbilityStones/wiki/Adept-Ability-Stones)
 
 <img src="https://puu.sh/xlPOW/7572e3c1a3.png">
 
@@ -23,11 +23,11 @@ This wiki applies to Ability Stones 2.x.x (x.2.x.x), for Minecraft versions 1.10
 
 ## Links
 
-Downloads: CurseForge
+Downloads: [CurseForge](https://minecraft.curseforge.com/projects/ability-stones-mod)
 
 Forum Post: MinecraftForums
 
-Source Code: GitHub
+Source Code: [GitHub](https://github.com/noahc3/AbilityStones)
 
 ## Other
 
