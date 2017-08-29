@@ -4,6 +4,8 @@ Magical dust is a core component in the mod. It is used to create mundane stones
 
 Magical dust can be obtained by mining its ore between Y levels 5 and 30. The block of ore will drop 1-2 pieces of magical dust.
 
+<img src="https://puu.sh/xlQlp/cb8a76ff9e.png" width="300">
+
 ## Usage
 
 ### Crafting
