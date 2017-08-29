@@ -4,7 +4,7 @@ The Advanced Ability Infuser is a higher level stone infuser.
 
 The Advanced Ability Infuser has many differences over its simpler counterpart:
 
-* It creates Adept Ability Stones.
+* It creates [Adept Ability Stones](https://github.com/noahc3/AbilityStones/wiki/Adept-Ability-Stones).
 
 * It has more abilities available for infusion.
 
@@ -24,13 +24,13 @@ To infuse multiple abilities, just combine multiple infusions' ingredients acros
 
 ### Dust Cosumption Curve
 
-The dust consumption when infusing is curved based on the number of real abilities (ie. non-upgrades) applied to the stone. When only one ability is present, the dust consumption will match the cost of the ability applied. A second ability would have it's dust cost added to the current dust cost, and then dust cost is reduced by 2. A third ability would have its dust cost added to the previous total, and then the dust cost is once again reduced, this time by 4. The same goes for the fourth ability, except the dust cost is reduced by another 6.
+The amount of [magical dust](https://github.com/noahc3/AbilityStones/wiki/Magical-Dust) consumed when infusing is curved based on the number of real abilities (ie. non-upgrades) applied to the stone. When only one ability is present, the dust consumption will match the cost of the ability applied. A second ability would have it's dust cost added to the current dust cost, and then dust cost is reduced by 2. A third ability would have its dust cost added to the previous total, and then the dust cost is once again reduced, this time by 4. The same goes for the fourth ability, except the dust cost is reduced by another 6.
 
 Here's a table to help explain:
 
 | **# Of Abilities** | **Total of Ability Dust Costs** | **Dust Cost Subtracted**       | **Final Dust Consumed** |
 |:------------------:|:-------------------------------:|--------------------------------|:-----------------------:|
-|          1         |                7                | 0 (1 * 2 - 2)                  |            7            |
+|          1         |                7                | 0 [(1 * 2 - 2)]                  |            7            |
 |          2         |                14               | 2 [(2 * 2 - 2) - (0)]          |            12           |
 |          3         |                21               | 6 [( 3 * 2 - 2) - (0 + 2)]     |            15           |
 |          4         |                28               | 12 [(4 * 2 - 2) - (0 + 2 + 4)] |            16           |
@@ -45,7 +45,7 @@ If you still don't understand, just try it out. The Advanced Ability Infuser rep
 
 ## Available Abilities & Upgrades
 
-For more information on how each ability works, see Adept Ability Stone.
+For more information on how each ability works, see [Adept Ability Stones](https://github.com/noahc3/AbilityStones/wiki/Adept-Ability-Stones).
 
 ### Abilities
 
