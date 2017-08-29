@@ -31,7 +31,7 @@
     * [Dust Consumption Curve](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#dust-cosumption-curve)
 * [Crafting Recipe](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#crafting-recipe)
 * [Abilities & Upgrades](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#available-abilities--upgrades)
-    * [Abilities](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#abilities}
+    * [Abilities](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#abilities)
     * [Upgrades](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#upgrades)
 
 ### [Advanced Ability Stones](https://github.com/noahc3/AbilityStones/wiki/Adept-Ability-Stones)
