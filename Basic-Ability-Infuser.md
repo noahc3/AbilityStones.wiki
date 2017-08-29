@@ -8,7 +8,7 @@ The basic ability infuser has only three input slots; one for a mundane stone, o
 
 ## Available Infusions
 
-For more information on what each ability does, see Basic Ability Stones.
+For more information on what each ability does, see [Basic Ability Stones](https://github.com/noahc3/AbilityStones/wiki/Basic-Ability-Stones).
 
 |   **Ability Stone**   |          **Ingredient**          |
 |:---------------------:|:--------------------------------:|
