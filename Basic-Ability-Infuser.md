@@ -2,7 +2,7 @@ The Basic Ability Infuser (or just Ability Infuser) is the entry-level block use
 
 ## Mechanics
 
-The basic ability infuser has only three input slots; one for a mundane stone, one for magical dust, and one for the ability-specific ingredient. While the basic infuser has less abilities it can infuse on a Mundane Stone than an Advanced Ability Infuser, it also consumes less dust for creating single-ability stones than an Advanced Ability Infuser, thus it still has perks over an Advanced Ability Infuser.
+The basic ability infuser has only three input slots; one for a mundane stone, one for [magical dust](https://github.com/noahc3/AbilityStones/wiki/Magical-Dust), and one for the ability-specific ingredient. While the basic infuser has less abilities it can infuse on a Mundane Stone than an [Advanced Ability Infuser](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser), it also consumes less dust for creating single-ability stones than an Advanced Ability Infuser, thus it still has perks over an Advanced Ability Infuser.
 
 <img src="https://puu.sh/xlQAU/f5a5a2c98b.png" width="300">
 
@@ -28,6 +28,6 @@ For more information on what each ability does, see Basic Ability Stones.
 
 ## Usage
 
-Advanced Ability Infuser
+[Advanced Ability Infuser](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser)
 
 <img src="https://puu.sh/xlR5N/e47fd83517.png" width="300">
