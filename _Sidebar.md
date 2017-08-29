@@ -27,5 +27,5 @@
 ### [Advanced Ability Infuser](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser)
 * [Overview](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser)
 * [Mechanics](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#mechanics)
-    * [Overview]((https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#mechanics))
+    * [Overview](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#mechanics)
     * [Dust Consumption Curve](https://github.com/noahc3/AbilityStones/wiki/Advanced-Ability-Infuser#dust-cosumption-curve)
